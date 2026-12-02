@@ -15,13 +15,9 @@
 
 ## 安装
 
-发布到 GitHub 后，将下方模块路径替换为你的仓库地址即可直接引入：
-
 ```sh
-go get github.com/yourname/go-sequencefile
+go get github.com/kevin-ywk/go-sequencefile
 ```
-
-> 发布前如需修改为你的 GitHub 地址，只需更新 `go.mod` 首行 `module` 以及 `example_test.go` 中的 import 路径即可。
 
 ## 快速开始
 
@@ -36,7 +32,7 @@ import (
 	"fmt"
 	"io"
 
-	sequencefile "github.com/yourname/go-sequencefile"
+	sequencefile "github.com/kevin-ywk/go-sequencefile"
 )
 
 func main() {

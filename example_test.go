@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"io"
 
-	sequencefile "github.com/yourname/go-sequencefile"
+	sequencefile "github.com/kevin-ywk/go-sequencefile"
 )
 
 func ExampleWriter_andReader() {
