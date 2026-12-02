@@ -1,0 +1,10 @@
+# Binaries & coverage
+*.exe
+*.test
+*.out
+coverage.txt
+
+# OS & IDE
+.DS_Store
+.idea/
+.vscode/
